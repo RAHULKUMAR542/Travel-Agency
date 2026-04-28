@@ -1,0 +1,486 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Destinations – WanderLux Travel</title>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+<!-- NAVBAR -->
+<nav class="navbar navbar-expand-lg fixed-top">
+  <div class="container">
+    <a class="navbar-brand" href="index.html">Wander<span>Lux</span></a>
+    <button class="navbar-toggler border-0" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu">
+      <span style="color:#fff;font-size:1.4rem;"><i class="fas fa-bars"></i></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navMenu">
+      <ul class="navbar-nav ms-auto align-items-lg-center gap-lg-1">
+        <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+        <li class="nav-item"><a class="nav-link" href="about.html">About Us</a></li>
+        <li class="nav-item"><a class="nav-link active" href="destinations.html">Destinations</a></li>
+        <li class="nav-item"><a class="nav-link" href="packages.html">Packages</a></li>
+        <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+        <li class="nav-item ms-lg-2"><a class="nav-link btn-book-nav" href="packages.html">Book Now</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<!-- PAGE HERO -->
+<section class="page-hero">
+  <div class="container page-hero-content">
+    <h1 class="page-hero-title">Our <span style="color:var(--secondary);">Destinations</span></h1>
+    <nav aria-label="breadcrumb">
+      <ol class="breadcrumb mb-0">
+        <li class="breadcrumb-item"><a href="index.html">Home</a></li>
+        <li class="breadcrumb-item active">Destinations</li>
+      </ol>
+    </nav>
+  </div>
+</section>
+
+<!-- SEARCH + FILTER -->
+<section class="py-5" style="background:var(--light-bg);">
+  <div class="container">
+    <div class="row justify-content-center">
+      <div class="col-lg-8">
+        <div class="input-group mb-4" style="box-shadow:var(--card-shadow);border-radius:14px;overflow:hidden;">
+          <span class="input-group-text" style="background:#fff;border:none;padding:16px 20px;color:var(--primary);font-size:1.1rem;"><i class="fas fa-search"></i></span>
+          <input type="text" id="destSearch" class="form-control border-0" placeholder="Search destinations, countries, experiences..." style="padding:16px;font-size:1rem;">
+          <button class="btn" style="background:var(--primary);color:#fff;padding:0 28px;font-weight:600;">Search</button>
+        </div>
+        <div class="d-flex flex-wrap gap-2 justify-content-center">
+          <button class="filter-btn active" data-filter="all">🌍 All Destinations</button>
+          <button class="filter-btn" data-filter="asia">🌏 Asia</button>
+          <button class="filter-btn" data-filter="europe">🏰 Europe</button>
+          <button class="filter-btn" data-filter="africa">🦁 Africa</button>
+          <button class="filter-btn" data-filter="americas">🌎 Americas</button>
+          <button class="filter-btn" data-filter="oceania">🐨 Oceania</button>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- DESTINATIONS GRID -->
+<section class="py-5">
+  <div class="container">
+    <div class="row g-4" id="destinationsGrid">
+
+      <!-- Bali -->
+      <div class="col-md-6 col-lg-4 animate-on-scroll">
+        <div class="dest-card card filterable-card h-100" data-category="asia" data-name="bali indonesia">
+          <div class="dest-card-img-wrap">
+            <img class="dest-card-img" src="https://images.unsplash.com/photo-1512100356356-de1b84283e18?w=600&h=400&fit=crop" alt="Bali">
+          </div>
+          <div class="dest-card-body">
+            <div class="dest-card-country">🇮🇩 Indonesia · Asia</div>
+            <h5 class="dest-card-title">Bali – Island of Gods</h5>
+            <p class="dest-card-info">Pristine rice terraces, volcanic peaks, ancient temples, and world-class surf beaches await in this magical Indonesian paradise.</p>
+            <div class="d-flex flex-wrap gap-1 mb-3">
+              <span class="tag-pill">Beaches</span><span class="tag-pill">Culture</span><span class="tag-pill">Surfing</span>
+            </div>
+            <div class="dest-card-footer">
+              <div class="dest-price">$1,299 <span>/ person</span></div>
+              <div class="dest-rating"><i class="fas fa-star"></i> 4.9 (842)</div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Santorini -->
+      <div class="col-md-6 col-lg-4 animate-on-scroll">
+        <div class="dest-card card filterable-card h-100" data-category="europe" data-name="santorini greece">
+          <div class="dest-card-img-wrap">
+            <img class="dest-card-img" src="https://images.unsplash.com/photo-1613395877344-13d4a8e0d49e?w=600&h=400&fit=crop" alt="Santorini">
+          </div>
+          <div class="dest-card-body">
+            <div class="dest-card-country">🇬🇷 Greece · Europe</div>
+            <h5 class="dest-card-title">Santorini – Caldera Views</h5>
+            <p class="dest-card-info">Blue-domed churches perched above volcanic cliffs, black sand beaches, exquisite wine, and the world's most romantic sunsets.</p>
+            <div class="d-flex flex-wrap gap-1 mb-3">
+              <span class="tag-pill">Romance</span><span class="tag-pill">Wine</span><span class="tag-pill">Views</span>
+            </div>
+            <div class="dest-card-footer">
+              <div class="dest-price">$2,199 <span>/ person</span></div>
+              <div class="dest-rating"><i class="fas fa-star"></i> 4.8 (619)</div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Maldives -->
+      <div class="col-md-6 col-lg-4 animate-on-scroll">
+        <div class="dest-card card filterable-card h-100" data-category="asia" data-name="maldives">
+          <div class="dest-card-img-wrap">
+            <img class="dest-card-img" src="https://images.unsplash.com/photo-1514282401047-d79a71a590e8?w=600&h=400&fit=crop" alt="Maldives">
+          </div>
+          <div class="dest-card-body">
+            <div class="dest-card-country">🇲🇻 Maldives · Asia</div>
+            <h5 class="dest-card-title">Maldives – Overwater Bliss</h5>
+            <p class="dest-card-info">Crystal-clear lagoons, luxury overwater bungalows, vibrant coral reefs teeming with marine life, and absolute seclusion.</p>
+            <div class="d-flex flex-wrap gap-1 mb-3">
+              <span class="tag-pill">Luxury</span><span class="tag-pill">Diving</span><span class="tag-pill">Honeymoon</span>
+            </div>
+            <div class="dest-card-footer">
+              <div class="dest-price">$3,499 <span>/ person</span></div>
+              <div class="dest-rating"><i class="fas fa-star"></i> 5.0 (421)</div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Kyoto -->
+      <div class="col-md-6 col-lg-4 animate-on-scroll">
+        <div class="dest-card card filterable-card h-100" data-category="asia" data-name="kyoto japan">
+          <div class="dest-card-img-wrap">
+            <img class="dest-card-img" src="https://images.unsplash.com/photo-1492571350019-22de08371fd3?w=600&h=400&fit=crop" alt="Kyoto">
+          </div>
+          <div class="dest-card-body">
+            <div class="dest-card-country">🇯🇵 Japan · Asia</div>
+            <h5 class="dest-card-title">Kyoto – Ancient Capital</h5>
+            <p class="dest-card-info">Thousands of ancient temples, traditional geisha districts, bamboo forests, and cherry blossoms in spring make Kyoto unforgettable.</p>
+            <div class="d-flex flex-wrap gap-1 mb-3">
+              <span class="tag-pill">Culture</span><span class="tag-pill">History</span><span class="tag-pill">Cherry Blossom</span>
+            </div>
+            <div class="dest-card-footer">
+              <div class="dest-price">$2,699 <span>/ person</span></div>
+              <div class="dest-rating"><i class="fas fa-star"></i> 4.9 (733)</div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Paris -->
+      <div class="col-md-6 col-lg-4 animate-on-scroll">
+        <div class="dest-card card filterable-card h-100" data-category="europe" data-name="paris france">
+          <div class="dest-card-img-wrap">
+            <img class="dest-card-img" src="https://images.unsplash.com/photo-1502602898657-3e91760cbb34?w=600&h=400&fit=crop" alt="Paris">
+          </div>
+          <div class="dest-card-body">
+            <div class="dest-card-country">🇫🇷 France · Europe</div>
+            <h5 class="dest-card-title">Paris – City of Light</h5>
+            <p class="dest-card-info">The Eiffel Tower, the Louvre, charming bistros, haute couture, and the most sophisticated dining scene in the world.</p>
+            <div class="d-flex flex-wrap gap-1 mb-3">
+              <span class="tag-pill">Art</span><span class="tag-pill">Food</span><span class="tag-pill">Fashion</span>
+            </div>
+            <div class="dest-card-footer">
+              <div class="dest-price">$1,899 <span>/ person</span></div>
+              <div class="dest-rating"><i class="fas fa-star"></i> 4.7 (1,204)</div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Kenya -->
+      <div class="col-md-6 col-lg-4 animate-on-scroll">
+        <div class="dest-card card filterable-card h-100" data-category="africa" data-name="kenya safari africa">
+          <div class="dest-card-img-wrap">
+            <img class="dest-card-img" src="https://images.unsplash.com/photo-1523805009345-7448845a9e53?w=600&h=400&fit=crop" alt="Kenya">
+          </div>
+          <div class="dest-card-body">
+            <div class="dest-card-country">🇰🇪 Kenya · Africa</div>
+            <h5 class="dest-card-title">Kenya – Wild Safari</h5>
+            <p class="dest-card-info">Witness the Great Migration in the Maasai Mara, track the Big Five, and stay in luxurious tented camps under the African stars.</p>
+            <div class="d-flex flex-wrap gap-1 mb-3">
+              <span class="tag-pill">Safari</span><span class="tag-pill">Wildlife</span><span class="tag-pill">Adventure</span>
+            </div>
+            <div class="dest-card-footer">
+              <div class="dest-price">$2,999 <span>/ person</span></div>
+              <div class="dest-rating"><i class="fas fa-star"></i> 4.9 (388)</div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Patagonia -->
+      <div class="col-md-6 col-lg-4 animate-on-scroll">
+        <div class="dest-card card filterable-card h-100" data-category="americas" data-name="patagonia chile argentina">
+          <div class="dest-card-img-wrap">
+            <img class="dest-card-img" src="https://images.unsplash.com/photo-1464822759844-d150baec0134?w=600&h=400&fit=crop" alt="Patagonia">
+          </div>
+          <div class="dest-card-body">
+            <div class="dest-card-country">🇨🇱 Chile · Americas</div>
+            <h5 class="dest-card-title">Patagonia – End of the World</h5>
+            <p class="dest-card-info">Dramatic glaciers, jagged Andean peaks, pristine lakes and the legendary Torres del Paine trekking circuit.</p>
+            <div class="d-flex flex-wrap gap-1 mb-3">
+              <span class="tag-pill">Hiking</span><span class="tag-pill">Glaciers</span><span class="tag-pill">Nature</span>
+            </div>
+            <div class="dest-card-footer">
+              <div class="dest-price">$3,199 <span>/ person</span></div>
+              <div class="dest-rating"><i class="fas fa-star"></i> 4.8 (267)</div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Amalfi -->
+      <div class="col-md-6 col-lg-4 animate-on-scroll">
+        <div class="dest-card card filterable-card h-100" data-category="europe" data-name="amalfi italy coast">
+          <div class="dest-card-img-wrap">
+            <img class="dest-card-img" src="https://images.unsplash.com/photo-1533105079780-92b9be482077?w=600&h=400&fit=crop" alt="Amalfi">
+          </div>
+          <div class="dest-card-body">
+            <div class="dest-card-country">🇮🇹 Italy · Europe</div>
+            <h5 class="dest-card-title">Amalfi Coast – La Dolce Vita</h5>
+            <p class="dest-card-info">Cliffside villages draped in bougainvillea, azure Mediterranean waters, fresh limoncello, and centuries of Renaissance art.</p>
+            <div class="d-flex flex-wrap gap-1 mb-3">
+              <span class="tag-pill">Scenic</span><span class="tag-pill">Coastal</span><span class="tag-pill">Food</span>
+            </div>
+            <div class="dest-card-footer">
+              <div class="dest-price">$2,399 <span>/ person</span></div>
+              <div class="dest-rating"><i class="fas fa-star"></i> 4.9 (511)</div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Machu Picchu -->
+      <div class="col-md-6 col-lg-4 animate-on-scroll">
+        <div class="dest-card card filterable-card h-100" data-category="americas" data-name="machu picchu peru">
+          <div class="dest-card-img-wrap">
+            <img class="dest-card-img" src="https://images.unsplash.com/photo-1587595431973-160d0d94add1?w=600&h=400&fit=crop" alt="Machu Picchu">
+          </div>
+          <div class="dest-card-body">
+            <div class="dest-card-country">🇵🇪 Peru · Americas</div>
+            <h5 class="dest-card-title">Machu Picchu – Lost City</h5>
+            <p class="dest-card-info">The iconic Inca citadel perched high in the Andes, the Sacred Valley, Cusco's colonial charm and Peruvian cuisine.</p>
+            <div class="d-flex flex-wrap gap-1 mb-3">
+              <span class="tag-pill">History</span><span class="tag-pill">Trekking</span><span class="tag-pill">Wonder</span>
+            </div>
+            <div class="dest-card-footer">
+              <div class="dest-price">$2,799 <span>/ person</span></div>
+              <div class="dest-rating"><i class="fas fa-star"></i> 4.8 (445)</div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+
+    <!-- No results -->
+    <div id="noResults" style="display:none;" class="text-center py-5">
+      <div style="font-size:4rem;">🔍</div>
+      <h4 style="color:var(--primary);font-family:'Playfair Display',serif;">No destinations found</h4>
+      <p style="color:var(--text-muted);">Try a different search term or filter.</p>
+    </div>
+  </div>
+</section>
+
+<!-- SMART TRIP MATCHER -->
+<section class="py-5" style="background:var(--light-bg);">
+  <div class="container py-4">
+    <div class="text-center mb-5 animate-on-scroll">
+      <span class="section-label">Smart Planner</span>
+      <h2 class="section-title">Find Your <span>Best-Fit Destination</span></h2>
+      <p class="section-subtitle mx-auto">Answer three quick questions and get destination ideas aligned to your travel style and budget.</p>
+    </div>
+    <div class="trip-planner-card animate-on-scroll">
+      <div class="row g-4 align-items-end">
+        <div class="col-md-4">
+          <label class="form-label">Budget Range</label>
+          <select id="plannerBudget" class="form-select">
+            <option value="all">Any budget</option>
+            <option value="budget">Under $2,000</option>
+            <option value="mid">$2,000 - $3,000</option>
+            <option value="luxury">Above $3,000</option>
+          </select>
+        </div>
+        <div class="col-md-4">
+          <label class="form-label">Travel Style</label>
+          <select id="plannerStyle" class="form-select">
+            <option value="all">Any style</option>
+            <option value="relax">Relaxation</option>
+            <option value="culture">Culture & History</option>
+            <option value="adventure">Adventure</option>
+            <option value="romance">Romance</option>
+          </select>
+        </div>
+        <div class="col-md-4">
+          <label class="form-label">Trip Length</label>
+          <select id="plannerDuration" class="form-select">
+            <option value="all">Flexible</option>
+            <option value="short">4-6 days</option>
+            <option value="medium">7-10 days</option>
+            <option value="long">10+ days</option>
+          </select>
+        </div>
+      </div>
+      <div class="d-flex flex-wrap gap-2 mt-4">
+        <button id="runMatcher" class="btn-secondary-custom">Show My Matches</button>
+        <button id="resetMatcher" class="btn-outline-custom">Reset</button>
+      </div>
+      <div id="plannerResults" class="planner-results mt-4" aria-live="polite"></div>
+    </div>
+  </div>
+</section>
+
+<!-- TRAVEL INTELLIGENCE -->
+<section class="py-5">
+  <div class="container py-4">
+    <div class="text-center mb-5 animate-on-scroll">
+      <span class="section-label">Travel Intelligence</span>
+      <h2 class="section-title">Plan Better, <span>Travel Smarter</span></h2>
+      <p class="section-subtitle mx-auto">Useful guidance from our destination specialists to help you book with confidence.</p>
+    </div>
+    <div class="row g-4">
+      <div class="col-md-6 col-lg-3 animate-on-scroll">
+        <div class="why-card h-100">
+          <div class="why-icon"><i class="fas fa-calendar-alt"></i></div>
+          <h5 class="why-title">Best Booking Window</h5>
+          <p class="why-text">Book 8-12 weeks ahead for most routes, and 4-6 months ahead for peak-season destinations like Japan in spring.</p>
+        </div>
+      </div>
+      <div class="col-md-6 col-lg-3 animate-on-scroll">
+        <div class="why-card h-100">
+          <div class="why-icon"><i class="fas fa-cloud-sun"></i></div>
+          <h5 class="why-title">Weather Reality Check</h5>
+          <p class="why-text">Shoulder seasons often offer the best value: pleasant weather, fewer crowds, and significantly better room rates.</p>
+        </div>
+      </div>
+      <div class="col-md-6 col-lg-3 animate-on-scroll">
+        <div class="why-card h-100">
+          <div class="why-icon"><i class="fas fa-suitcase-rolling"></i></div>
+          <h5 class="why-title">Pack by Activity</h5>
+          <p class="why-text">Pack based on your itinerary, not just destination climate. Trekking days, boat days, and city days need different essentials.</p>
+        </div>
+      </div>
+      <div class="col-md-6 col-lg-3 animate-on-scroll">
+        <div class="why-card h-100">
+          <div class="why-icon"><i class="fas fa-shield-alt"></i></div>
+          <h5 class="why-title">Protection Matters</h5>
+          <p class="why-text">Always choose plans that cover medical emergencies, flight delays, and activity disruptions, especially for adventure itineraries.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PHOTO GALLERY -->
+<section class="py-5" style="background:var(--light-bg);">
+  <div class="container py-4">
+    <div class="text-center mb-5 animate-on-scroll">
+      <span class="section-label">Visual Journey</span>
+      <h2 class="section-title">Destination <span>Gallery</span></h2>
+      <p class="section-subtitle mx-auto">Click any photo to view full size</p>
+    </div>
+    <div class="row g-3">
+      <div class="col-6 col-md-4 animate-on-scroll">
+        <div class="gallery-item" style="height:260px;border-radius:16px;overflow:hidden;">
+          <img src="https://images.unsplash.com/photo-1488085061387-422e29b40080?w=500&h=400&fit=crop" alt="Gallery" style="width:100%;height:100%;object-fit:cover;transition:transform 0.4s;">
+        </div>
+      </div>
+      <div class="col-6 col-md-4 animate-on-scroll">
+        <div class="gallery-item" style="height:260px;border-radius:16px;overflow:hidden;">
+          <img src="https://images.unsplash.com/photo-1469474968028-56623f02e42e?w=500&h=400&fit=crop" alt="Gallery" style="width:100%;height:100%;object-fit:cover;transition:transform 0.4s;">
+        </div>
+      </div>
+      <div class="col-6 col-md-4 animate-on-scroll">
+        <div class="gallery-item" style="height:260px;border-radius:16px;overflow:hidden;">
+          <img src="https://images.unsplash.com/photo-1433838552652-f9a46b332c40?w=500&h=400&fit=crop" alt="Gallery" style="width:100%;height:100%;object-fit:cover;transition:transform 0.4s;">
+        </div>
+      </div>
+      <div class="col-6 col-md-3 animate-on-scroll">
+        <div class="gallery-item" style="height:200px;border-radius:16px;overflow:hidden;">
+          <img src="https://images.unsplash.com/photo-1470770841072-f978cf4d019e?w=400&h=300&fit=crop" alt="Gallery" style="width:100%;height:100%;object-fit:cover;transition:transform 0.4s;">
+        </div>
+      </div>
+      <div class="col-6 col-md-3 animate-on-scroll">
+        <div class="gallery-item" style="height:200px;border-radius:16px;overflow:hidden;">
+          <img src="https://images.unsplash.com/photo-1517760444937-f6397edcbbcd?w=400&h=300&fit=crop" alt="Gallery" style="width:100%;height:100%;object-fit:cover;transition:transform 0.4s;">
+        </div>
+      </div>
+      <div class="col-6 col-md-3 animate-on-scroll">
+        <div class="gallery-item" style="height:200px;border-radius:16px;overflow:hidden;">
+          <img src="https://images.unsplash.com/photo-1503220317375-aaad61436b1b?w=400&h=300&fit=crop" alt="Gallery" style="width:100%;height:100%;object-fit:cover;transition:transform 0.4s;">
+        </div>
+      </div>
+      <div class="col-6 col-md-3 animate-on-scroll">
+        <div class="gallery-item" style="height:200px;border-radius:16px;overflow:hidden;">
+          <img src="https://images.unsplash.com/photo-1469854523086-cc02fe5d8800?w=400&h=300&fit=crop" alt="Gallery" style="width:100%;height:100%;object-fit:cover;transition:transform 0.4s;">
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CTA -->
+<section class="cta-section">
+  <div class="container">
+    <div class="row align-items-center">
+      <div class="col-lg-8">
+        <h2 class="cta-title">Can't Decide? Let Us Help You Choose!</h2>
+        <p class="cta-subtitle mt-2">Our experts will match you to your perfect destination in minutes.</p>
+      </div>
+      <div class="col-lg-4 text-lg-end mt-4 mt-lg-0">
+        <a href="contact.html" class="btn-primary-custom me-3">Speak to an Expert</a>
+        <a href="packages.html" class="btn-outline-custom">View Packages</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="container">
+    <div class="row g-5">
+      <div class="col-lg-4">
+        <div class="footer-brand">Wander<span>Lux</span></div>
+        <p class="footer-tagline">Crafting extraordinary journeys since 2006.</p>
+        <div class="footer-social">
+          <a href="#"><i class="fab fa-facebook-f"></i></a>
+          <a href="#"><i class="fab fa-instagram"></i></a>
+          <a href="#"><i class="fab fa-twitter"></i></a>
+          <a href="#"><i class="fab fa-youtube"></i></a>
+        </div>
+      </div>
+      <div class="col-sm-6 col-lg-2">
+        <div class="footer-heading">Quick Links</div>
+        <ul class="footer-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="destinations.html">Destinations</a></li>
+          <li><a href="packages.html">Packages</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+      <div class="col-sm-6 col-lg-3">
+        <div class="footer-heading">Destinations</div>
+        <ul class="footer-links">
+          <li><a href="#">Bali, Indonesia</a></li>
+          <li><a href="#">Santorini, Greece</a></li>
+          <li><a href="#">Maldives</a></li>
+          <li><a href="#">Paris, France</a></li>
+          <li><a href="#">Kenya Safari</a></li>
+        </ul>
+      </div>
+      <div class="col-lg-3">
+        <div class="footer-heading">Newsletter</div>
+        <p style="font-size:0.88rem;color:rgba(255,255,255,0.6);margin-bottom:16px;">Get exclusive deals in your inbox.</p>
+        <div class="input-group">
+          <input type="email" class="form-control" placeholder="Your email" style="border-radius:10px 0 0 10px;background:rgba(255,255,255,0.1);border:1px solid rgba(255,255,255,0.2);color:#fff;">
+          <button class="btn" style="background:var(--secondary);color:var(--primary);font-weight:700;border-radius:0 10px 10px 0;">Go</button>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <div class="container d-flex flex-wrap justify-content-between">
+      <p class="footer-bottom-text mb-0">© 2025 WanderLux Travel Agency. All rights reserved.</p>
+      <p class="footer-bottom-text mb-0">Privacy Policy · Terms of Service</p>
+    </div>
+  </div>
+</footer>
+
+<button id="backToTop" style="display:none;position:fixed;bottom:28px;right:28px;width:46px;height:46px;background:var(--primary);color:#fff;border:none;border-radius:50%;cursor:pointer;z-index:999;align-items:center;justify-content:center;font-size:1.1rem;box-shadow:0 4px 16px rgba(0,0,0,0.2);">
+  <i class="fas fa-arrow-up"></i>
+</button>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>
